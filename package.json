@@ -1,0 +1,33 @@
+{
+  "name": "vscode-mobile-selection",
+  "displayName": "Mobile Selection",
+  "description": "Nano-style set-mark text selection for touchscreen devices",
+  "version": "0.0.1",
+  "publisher": "c17932",
+  "engines": { "vscode": "^1.85.0" },
+  "categories": ["Keymaps", "Other"],
+  "main": "./extension.js",
+  "activationEvents": ["onStartupFinished"],
+  "contributes": {
+    "commands": [
+      { "command": "mobileSelection.toggleMark", "title": "Selection: Toggle Mark" },
+      { "command": "mobileSelection.cancelSelection", "title": "Selection: Cancel" },
+      { "command": "mobileSelection.moveLeft", "title": "Selection: Move Left" },
+      { "command": "mobileSelection.moveRight", "title": "Selection: Move Right" },
+      { "command": "mobileSelection.moveUp", "title": "Selection: Move Up" },
+      { "command": "mobileSelection.moveDown", "title": "Selection: Move Down" }
+    ],
+    "configuration": {
+      "title": "Mobile Selection",
+      "properties": {
+        "mobileSelection.showStatusBarItem": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show the mark toggle in the status bar."
+        }
+      }
+    },
+    "menus": {}
+  },
+  "scripts": { "package": "npx @vscode/vsce package" }
+}

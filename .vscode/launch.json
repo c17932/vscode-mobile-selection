@@ -1,0 +1,7 @@
+{
+  "name": "Mobile Selection",
+  "type": "extensionHost",
+  "request": "launch",
+  "runArgs": ["--extensionDevelopmentPath=${workspaceFolder}"],
+  "stopOnEntry": false
+}
